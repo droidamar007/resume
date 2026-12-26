@@ -1,5 +1,5 @@
 # Amarnath Kushwaha's Resume
-This repostory is create to contain the personal work profile/resume.
+This repostory has been created to contain the personal work profile/resume. Please do not clone or fork this.
 
 ## Copyright & License
 
