@@ -1,83 +1,324 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Amar - Resume</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="Amarnath Kushwaha — Technical Product Lead with 10+ years of experience in product leadership, Java, Spring Boot, microservices and cloud architecture.">
+  <meta name="author" content="Amarnath Kushwaha">
+  <title>Amarnath Kushwaha | Technical Product Lead</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
 
-  <!-- Floating Print/Download Button (Hidden when printing) -->
-  <div class="no-print action-bar">
-    <button onclick="window.print()">Download / Save as PDF</button>
+<body>
+  <div class="toolbar no-print">
+    <span>Click the button to download the resume as a PDF. Please note that mobile number is hidden for privacy.</span>
+    <button type="button" id="downloadBtn">Download Resume (PDF)</button>
   </div>
 
-  <!-- A4 Paper Container -->
-  <main class="resume-page">
-    <header class="resume-header">
-      <h1>Amar</h1>
-      <p class="subtitle">Software Developer</p>
-      <div class="contact-info">
-        <span>email@example.com</span> • 
-        <span>+91 135445667</span> • 
-        <span>City, India</span> • 
-        <a href="https://github.com" target="_blank">https://github.com</a>
-      </div>
-    </header>
+  <main class="resume" id="resume">
+    <!-- PAGE 1 -->
+    <section class="page page-one">
+      <header class="header">
+        <div class="identity">
+          <h1>AMARNATH KUSHWAHA</h1>
+          <div class="role">Technical Product Lead</div>
+          <div class="contact-line">
+            <span>☎ &nbsp;+91-99******84</span>
+            <span>✉ &nbsp;amarupskill@gmail.com</span>
+            <a href="https://www.linkedin.com/in/amarnath-kushwaha-5664507b/">↗
+              &nbsp;linkedin.com/in/amarnath-kushwaha-5664507b</a>
+          </div>
+          <div class="contact-line second">
+            <a href="https://coderzduniya.blogspot.com">▣ &nbsp;coderzduniya.blogspot.com</a>
+            <span>⌖ &nbsp;Greater Noida West, UP</span>
+          </div>
+        </div>
+        <img class="profile-photo" src="assets/profile.png" alt="Amarnath Kushwaha">
+      </header>
 
-    <section class="resume-section">
-      <h2>Professional Summary</h2>
-      <p>
-        Detail-oriented Software Developer with experience building scalable web applications and backend systems. 
-        Skilled in Java, modern web technologies, and clean architecture.
-      </p>
+      <section class="summary section">
+        <h2>SUMMARY</h2>
+        <p>I am a Technical Product Lead with 10+ years of experience bridging product strategy and engineering
+          execution, leading cross-functional teams to deliver scalable, high-impact solutions. Strong expertise in
+          Microservices architecture, Java, Spring Boot, and cloud platforms including AWS and Azure, with a proven
+          ability to design robust systems aligned with business objectives. Experienced in driving end-to-end product
+          lifecycles, from roadmap planning and architecture design to release management and stakeholder collaboration,
+          while fostering efficient processes, technical excellence, and continuous improvement in dynamic environments.
+        </p>
+      </section>
+
+      <section class="section experience">
+        <h2>EXPERIENCE</h2>
+        <div class="timeline">
+          <article class="job">
+            <div class="job-meta"><strong>02/2024</strong><span>Greater Noida, UP</span></div>
+            <div class="job-content">
+              <div class="job-title">Tech Product Lead</div>
+              <div class="company">Volkswagen IT Services</div>
+              <p class="company-desc">A leading company in automotive technology solutions</p>
+              <ul>
+                <li>Handling team members and providing technical guidance</li>
+                <li>Lead and mentor cross-functional engineering teams, providing technical direction, architectural
+                  guidance, and fostering a culture of ownership and high performance.</li>
+                <li>Drive sprint planning, execution, and retrospectives to ensure predictable delivery aligned with
+                  product roadmaps and business priorities.</li>
+                <li>Facilitate backlog refinement sessions, translating business requirements into well-defined,
+                  prioritized, and estimable user stories.</li>
+                <li>Own application architecture discussions and decision-making, ensuring scalable, secure, and
+                  maintainable system design aligned with long-term product vision.</li>
+                <li>Conduct rigorous code reviews to enforce best practices, improve code quality, and maintain
+                  engineering standards across the team.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="job">
+            <div class="job-meta"><strong>04/2022 - 01/2024</strong><span>Greater Noida, UP</span></div>
+            <div class="job-content">
+              <div class="job-title">IT Specialist</div>
+              <div class="company">Volkswagen IT Services</div>
+              <p class="company-desc">A leading company in automotive technology solutions</p>
+              <ul>
+                <li>Provided strategic technical guidance and mentorship to team members, ensuring alignment with
+                  engineering standards and best practices.</li>
+                <li>Led application architecture discussions and finalized scalable, secure, and high-performance system
+                  designs.</li>
+                <li>Designed and developed robust RESTful APIs to implement core business logic with a focus on
+                  performance, reliability, and maintainability.</li>
+                <li>Conducted comprehensive code reviews to improve code quality, enforce design principles, and reduce
+                  production defects.</li>
+                <li>Managed build pipelines and release processes, ensuring smooth artifact generation and stable
+                  deployments across environments.</li>
+                <li>Delivered project demonstrations to stakeholders and clients, effectively communicating technical
+                  solutions and business value.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="job">
+            <div class="job-meta"><strong>02/2020 - 03/2022</strong><span>Greater Noida, UP</span></div>
+            <div class="job-content">
+              <div class="job-title">Senior Software Engineer</div>
+              <div class="company">Volkswagen IT Services</div>
+              <p class="company-desc">A leading company in automotive technology solutions</p>
+              <ul>
+                <li>Implement business logic</li>
+                <li>Designed and implemented complex business logic aligned with product requirements and enterprise
+                  standards.</li>
+                <li>Performed Cloud HSM analysis and led secure integration with backend services to enable encryption,
+                  key management, and digital signing workflows.</li>
+                <li>Integrated Python-based signing tool with backend systems, ensuring secure, reliable, and scalable
+                  communication between components.</li>
+                <li>Collaborated directly with clients for requirement clarification, technical discussions, and
+                  delivered product demonstrations showcasing implemented features and value.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
     </section>
 
-    <section class="resume-section">
-      <h2>Work Experience</h2>
-      
-      <div class="entry">
-        <div class="entry-header">
-          <h3>Software Engineer — Tech Company</h3>
-          <span class="date">Jan 2024 – Present</span>
+    <!-- PAGE 2 -->
+    <section class="page page-two">
+      <section class="section experience continuation">
+        <h2>EXPERIENCE</h2>
+        <div class="timeline">
+          <article class="job">
+            <div class="job-meta"><strong>08/2018 - 01/2020</strong><span>Noida, UP</span></div>
+            <div class="job-content">
+              <div class="job-title">Senior Associate Technical</div>
+              <div class="company">Nagarro Software Pvt Ltd</div>
+              <p class="company-desc">A global software development company</p>
+              <ul>
+                <li>Led the design and development of scalable backend services and enterprise-grade solutions,
+                  contributing to high performance applications aligned with client business objectives.</li>
+                <li>Collaborated with cross-functional teams and stakeholders to deliver end-to-end features with strong
+                  architecture.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="job">
+            <div class="job-meta"><strong>01/2015 - 07/2018</strong><span>Noida, UP</span></div>
+            <div class="job-content">
+              <div class="job-title">Software Engineer</div>
+              <div class="company">VVD Technologies Pvt Ltd</div>
+              <p class="company-desc">A technology solutions provider</p>
+              <ul>
+                <li>Designed and developed backend services and RESTful APIs to implement core business logic, ensuring
+                  scalability, performance, and maintainability.</li>
+                <li>Collaborated with cross-functional teams to gather requirements, troubleshoot production issues, and
+                  deliver high quality software within defined timelines.</li>
+              </ul>
+            </div>
+          </article>
         </div>
-        <ul>
-          <li>Developed and maintained RESTful APIs using Java and Spring Boot, improving response times by 25%.</li>
-          <li>Collaborated with cross-functional teams to ship responsive front-end features using HTML, CSS, and JavaScript.</li>
-        </ul>
-      </div>
+      </section>
 
-      <div class="entry">
-        <div class="entry-header">
-          <h3>Junior Developer — Web Solutions</h3>
-          <span class="date">Jun 2022 – Dec 2023</span>
+      <section class="section education">
+        <h2>EDUCATION</h2>
+        <div class="education-row">
+          <div class="education-meta"><strong>08/2008 - 06/2011</strong><span>Rohtak, Haryana</span></div>
+          <div>
+            <div class="job-title">Bachelor of Computer Application</div>
+            <div class="company">Maharshi Dayanand University</div>
+          </div>
         </div>
-        <ul>
-          <li>Built reusable UI components and automated build pipelines using Gradle.</li>
-          <li>Resolved critical production bugs and wrote unit tests achieving 85% code coverage.</li>
-        </ul>
-      </div>
+        <div class="education-row">
+          <div class="education-meta"><strong>08/2011 - 06/2015</strong><span>Gorakhpur, UP</span></div>
+          <div>
+            <div class="job-title">Master of Computer Application (MCA)</div>
+            <div class="company">Madan Mohan Engineer College</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section skills">
+        <h2>SKILLS</h2>
+        <p><b>Product &amp; Leadership:</b> Product Roadmap Planning, Stakeholder Management, Requirement Analysis &amp;
+          PRD Definition, Agile/Scrum Leadership, Sprint Planning &amp; Estimation, Backlog Grooming, Risk &amp; Release
+          Management, Cross-Functional Team Leadership, Client Interaction, KPI/OKR Alignment</p>
+        <p><b>Architecture &amp; System Design:</b> System Design, Microservices Architecture, Distributed Systems,
+          Event-Driven Architecture, Secure Application Design, REST API Design</p>
+        <p><b>Backend Development:</b> Java, Spring Boot, Spring Data JPA, Spring Security, Spring REST, Spring AOP</p>
+        <p><b>Cloud &amp; Infrastructure:</b> AWS (EC2, ECS, ECR, S3, RDS, DynamoDB, Lambda, Route53, VPC, CloudWatch,
+          SNS, SQS), CloudFormation, CDK</p>
+        <p><b>DevOps &amp; CI/CD:</b> Docker, Jenkins, CI/CD, AWS Code Pipeline, AWS Code Build</p>
+        <p><b>Frontend (Basics):</b> Angular, HTML, CSS</p>
+        <p><b>Testing &amp; Code Quality:</b> JUnit, Mockito, SonarQube, Check Style</p>
+        <p><b>Security &amp; Identity:</b> Key-Cloak, Spring Security, AWS Cloud-HSM Integration</p>
+        <p><b>Developer Tools:</b> Git, Git Bash, Postman, GitHub Copilot</p>
+        <p><b>Collaboration:</b> Jira, Confluence, Miro, Whiteboard</p>
+        <p><b>IDEs:</b> IntelliJ IDEA, Eclipse, VS Code, PyCharm, WebStorm</p>
+      </section>
     </section>
 
-    <section class="resume-section">
-      <h2>Technical Skills</h2>
-      <p class="skills-list">
-        <strong>Languages:</strong> Java, JavaScript, SQL, HTML5, CSS3<br>
-        <strong>Tools & Frameworks:</strong> Spring Boot, Gradle, Git, Docker, Linux
-      </p>
-    </section>
+    <!-- PAGE 3 -->
+    <section class="page page-three">
+      <div class="page-three-grid">
+        <section class="section projects">
+          <h2>PROJECTS</h2>
+          <article class="project">
+            <h3>BKM Neon</h3>
+            <div class="project-meta">▦ 2023 &nbsp;&nbsp; ⌖ Gurugram, India</div>
+            <p>BKM NEON enables all participants within the BKM process to make a high-quality, proactive supply
+              statement by providing an end-to-end integrated system support for logistics.</p>
+            <ul>
+              <li>Handling team members and providing technical guidance</li>
+              <li>Application architecture discussion and finalization</li>
+              <li>Build and release artifacts</li>
+              <li>Led architecture and development of BKM NEON, an enterprise logistics platform improving supply chain
+                visibility and proactive planning.</li>
+              <li>Mentored engineers and drove best practices in scalable microservices architecture, code quality, and
+                system reliability.</li>
+              <li>Owned sprint planning, backlog refinement, and delivery execution, ensuring alignment with product and
+                business goals.</li>
+            </ul>
+          </article>
+          <article class="project">
+            <h3>R360</h3>
+            <div class="project-meta">▦ 2022 &nbsp;&nbsp; ⌖ Gurugram, India</div>
+            <p>R360 is an enterprise portal enabling resource allocation, HR hiring forecasts, and finance billing,
+              improving workforce visibility, operational efficiency, and centralized management across organizational
+              functions and teams.</p>
+            <ul>
+              <li>Provided technical guidance to team members.</li>
+              <li>Participated in application architecture discussions.</li>
+              <li>Architected and delivered R360, used by 500+ employees and leadership, improving resource allocation
+                efficiency by 30%.</li>
+              <li>Enabled HR workforce forecasting, reducing hiring delays by 25% and improving project readiness.</li>
+              <li>Automated billing and financial tracking, improving invoicing accuracy by 40% and reducing manual
+                effort.</li>
+              <li>Led end-to-end architecture, development, and deployment using Java, Spring Boot, Microservices, and
+                AWS, ensuring scalability and reliability.</li>
+            </ul>
+          </article>
+          <article class="project">
+            <h3>Move by Volkswagen SA</h3>
+            <div class="project-meta">▦ 2020 &nbsp;&nbsp; ⌖ Gurugram, India</div>
+            <p>Ride hailing application (like Ola, Uber) for Volkswagen South Africa. We migrated the application
+              developed in PHP to spring boot microservice architecture.</p>
+            <ul>
+              <li>Led migration of a legacy PHP monolithic ride-hailing platform to a scalable Spring Boot microservices
+                architecture, improving system scalability, maintainability, and deployment efficiency.</li>
+              <li>Designed and developed RESTful APIs for core ride management, booking, and business workflows,
+                ensuring high reliability and seamless system integration.</li>
+              <li>Actively contributed to architecture discussions, defining scalable, cloud-ready solutions aligned
+                with long-term product and business goals.</li>
+              <li>Performed rigorous code reviews to enforce clean architecture, secure coding standards, and maintain
+                high-quality production-ready code.</li>
+              <li>Implemented CI/CD build and release processes, improving deployment reliability and accelerating
+                release cycles.</li>
+              <li>Collaborated directly with global clients and stakeholders, delivering technical demos, gathering
+                requirements, and ensuring successful feature delivery.</li>
+            </ul>
+          </article>
+          <article class="project">
+            <h3>Lufthansa-Cargo</h3>
+            <div class="project-meta">▦ 2018 &nbsp;&nbsp; ⌖ Gurugram, India</div>
+            <p>The platform provides digital e-Services for booking, real-time shipment tracking, and logistics
+              management, improving transparency, operational efficiency, and global cargo supply chain visibility.</p>
+            <ul>
+              <li>Contributed to the development and enhancement of Lufthansa Cargo’s enterprise e-Services platform,
+                enabling global customers to book shipments, track cargo, and manage logistics operations efficiently.
+              </li>
+              <li>Designed and implemented scalable backend services and APIs to support booking workflows, shipment
+                tracking, and real-time logistics visibility across international cargo operations.</li>
+              <li>Improved system reliability, performance, and deployment efficiency by contributing to Liferay
+                portlets.</li>
+            </ul>
+          </article>
+        </section>
 
-    <section class="resume-section">
-      <h2>Education</h2>
-      <div class="entry">
-        <div class="entry-header">
-          <h3>B.Tech in Computer Science — University Name</h3>
-          <span class="date">2018 – 2022</span>
-        </div>
+        <aside class="sidebar">
+          <section class="section">
+            <h2>KEY ACHIEVEMENTS</h2>
+            <div class="award">
+              <div class="award-icon">🏅</div>
+              <div>
+                <h3>Trendsetter Award</h3>
+                <p>Volkswagen Trendsetter Award highlighting contribution to successful software development</p>
+              </div>
+            </div>
+            <div class="award">
+              <div class="award-icon">🏅</div>
+              <div>
+                <h3>Innovation Award</h3>
+                <p>Volkswagen Innovation Award highlighting contribution to project infra cost optimization.</p>
+              </div>
+            </div>
+            <div class="award">
+              <div class="award-icon">🏅</div>
+              <div>
+                <h3>Instapat Award</h3>
+                <p>Volkswagen Instapat Award recognize excellence in project execution.</p>
+              </div>
+            </div>
+          </section>
+          <section class="section certifications">
+            <h2>CERTIFICATIONS</h2>
+            <div class="cert">
+              <h3>AWS Certified Solutions Architect – Professional</h3>
+              <p>Hands-on experience designing large-scale distributed microservices systems on AWS. Strong expertise in
+                cloud governance, architecture patterns, reliability engineering, and cost optimization aligned with
+                enterprise-grade systems.</p>
+            </div>
+            <div class="cert">
+              <h3>Project Management Development Certification</h3>
+              <p>Enhanced expertise in team leadership, performance coaching, stakeholder communication, conflict
+                resolution, and decision-making. Applied structured people-management frameworks to improve team
+                productivity, ownership, and delivery predictability within Agile product teams.</p>
+            </div>
+            <div class="cert">
+              <h3>Certified SAFe® 6 Agilist</h3>
+              <p>SAFe certified leader driving Agile transformation, program execution, stakeholder alignment, and value
+                delivery across enterprise-scale teams using Lean-Agile principles and release train collaboration.</p>
+            </div>
+          </section>
+        </aside>
       </div>
     </section>
   </main>
-
+  <script src="script.js"></script>
 </body>
+
 </html>
