@@ -1,10 +1,83 @@
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
-<html lang="en" style="width:100%; height:100%;">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta http-equiv="content-type" content="text/html; charset=utf-8">
-  <title>Amar's Resume</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amar - Resume</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-  <body style="width:100%; height:100%; margin:0;">
-    <iframe src="https://docs.google.com/gview?url=https://github.com/droidamar007/resume/blob/main/Amarnath%20Kushwaha%20Resume.pdf&embedded=true" style="width:100%; height:100%;" frameborder="0"></iframe>
-  </body>
+<body>
+
+  <!-- Floating Print/Download Button (Hidden when printing) -->
+  <div class="no-print action-bar">
+    <button onclick="window.print()">Download / Save as PDF</button>
+  </div>
+
+  <!-- A4 Paper Container -->
+  <main class="resume-page">
+    <header class="resume-header">
+      <h1>Amar</h1>
+      <p class="subtitle">Software Developer</p>
+      <div class="contact-info">
+        <span>email@example.com</span> • 
+        <span>+91 135445667</span> • 
+        <span>City, India</span> • 
+        <a href="https://github.com" target="_blank">https://github.com</a>
+      </div>
+    </header>
+
+    <section class="resume-section">
+      <h2>Professional Summary</h2>
+      <p>
+        Detail-oriented Software Developer with experience building scalable web applications and backend systems. 
+        Skilled in Java, modern web technologies, and clean architecture.
+      </p>
+    </section>
+
+    <section class="resume-section">
+      <h2>Work Experience</h2>
+      
+      <div class="entry">
+        <div class="entry-header">
+          <h3>Software Engineer — Tech Company</h3>
+          <span class="date">Jan 2024 – Present</span>
+        </div>
+        <ul>
+          <li>Developed and maintained RESTful APIs using Java and Spring Boot, improving response times by 25%.</li>
+          <li>Collaborated with cross-functional teams to ship responsive front-end features using HTML, CSS, and JavaScript.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <h3>Junior Developer — Web Solutions</h3>
+          <span class="date">Jun 2022 – Dec 2023</span>
+        </div>
+        <ul>
+          <li>Built reusable UI components and automated build pipelines using Gradle.</li>
+          <li>Resolved critical production bugs and wrote unit tests achieving 85% code coverage.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="resume-section">
+      <h2>Technical Skills</h2>
+      <p class="skills-list">
+        <strong>Languages:</strong> Java, JavaScript, SQL, HTML5, CSS3<br>
+        <strong>Tools & Frameworks:</strong> Spring Boot, Gradle, Git, Docker, Linux
+      </p>
+    </section>
+
+    <section class="resume-section">
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-header">
+          <h3>B.Tech in Computer Science — University Name</h3>
+          <span class="date">2018 – 2022</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+</body>
 </html>
